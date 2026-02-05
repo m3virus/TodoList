@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Todolist.Domain/Todolist.Domain.csproj" />
+  <Project Path="Todolist.Infrastructure/Todolist.Infrastructure.csproj" />
+  <Project Path="Todolist.UseCase/Todolist.UseCase.csproj" />
+  <Project Path="TodoList/Todolist.Present.csproj" />
+</Solution>
